@@ -22,6 +22,8 @@ On container start, SSH keys are auto-generated if missing:
 - `./ssh/id_ed25519`
 - `./ssh/id_ed25519.pub`
 
+**Permission fix:** If mounted directories have incorrect ownership (e.g., created by root), the entrypoint automatically fixes permissions and prints a warning.
+
 ## First-time setup
 
 Create a `.env` file to match your host UID/GID:
