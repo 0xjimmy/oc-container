@@ -12,6 +12,7 @@ RUN pacman -Syu --noconfirm --needed \
     ca-certificates \
     curl \
     git \
+    github-cli \
     openssh \
     sudo \
     && pacman -Scc --noconfirm || true

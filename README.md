@@ -1,14 +1,21 @@
 # OpenCode (Arch + AUR) Docker setup
 
-This is a lightweight local-dev container that installs `opencode-bin` from AUR on top of an Arch Linux base image.
+Lightweight local-dev container running Arch Linux with OpenCode and GitHub CLI.
 
-## Local directories (mounted into the container)
+## Container environment
+
+- **OS**: Arch Linux
+- **Tools**: `opencode-bin` (AUR), `gh` (GitHub CLI), `base-devel`, `git`, `openssh`
+
+## Local directories
 
 These are expected relative to where you run `docker compose`:
 
-- `./dev/` -> `/home/opencode/dev/`
-- `./config/` -> `/home/opencode/.config/opencode/`
-- `./ssh/` -> `/home/opencode/.ssh/`
+| Local | Container | Purpose |
+|-------|-----------|---------|
+| `./dev/` | `/home/opencode/dev/` | Repos and projects |
+| `./config/` | `/home/opencode/.config/opencode/` | OpenCode configuration |
+| `./ssh/` | `/home/opencode/.ssh/` | SSH keys (add pub key to GitHub for auth) |
 
 On container start, SSH keys are auto-generated if missing:
 
