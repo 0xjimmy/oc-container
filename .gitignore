@@ -1,0 +1,28 @@
+# Build artifacts
+*.o
+*.so
+*.a
+
+# Package caches
+.cache/
+pkg/
+
+# Editor/IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SSH keys (should never be committed)
+*ssh/
+*ssh.pub
+
+# Config with potential secrets
+config/
+
+# Dev workspace
+dev/
